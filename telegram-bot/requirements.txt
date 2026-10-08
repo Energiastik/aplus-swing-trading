@@ -1,0 +1,11 @@
+python-telegram-bot==21.4
+yfinance
+pandas
+pandas_ta
+numpy
+mplfinance
+feedparser
+requests
+openai
+Pillow
+matplotlib
